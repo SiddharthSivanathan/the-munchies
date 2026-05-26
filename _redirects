@@ -1,0 +1,11 @@
+# Netlify / Cloudflare Pages clean URLs
+/home          /index.html        200
+/menu          /menu.html         200
+/reviews       /reviews.html      200
+/reservation   /reservation.html  200
+/book          /reservation.html  301
+/enquiry       /enquiry.html      200
+/contact       /enquiry.html      301
+
+# SPA-style fallback for missing pages
+/*             /404.html          404

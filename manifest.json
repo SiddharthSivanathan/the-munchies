@@ -1,0 +1,19 @@
+{
+  "name": "The Munchies — Premium Vegetarian Restaurant",
+  "short_name": "The Munchies",
+  "description": "Pure-vegetarian fine dining in Madurai — wood-fired pizzas, gourmet pasta, momos & Indian classics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5efe3",
+  "theme_color": "#1f2e18",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
