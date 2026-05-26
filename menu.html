@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — The Munchies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar scrolled">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L8 8H4l4 5-2 8 6-4 6 4-2-8 4-5h-4z"/></svg>
+        The<em>Munchies</em>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="reservation.html" class="nav-cta">Reserve Table</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Our Menu</span>
+      <h1>Crafted, <em>course</em> by course.</h1>
+      <p>A celebration of vegetarian cuisine — from wood-fired classics to comforting Indian favourites. Every plate, made to order.</p>
+    </div>
+  </header>
+
+  <section class="menu-section">
+    <div class="container">
+
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-tab="starters">Starters</button>
+        <button class="menu-tab" data-tab="pizzas">Wood-Fire Pizzas</button>
+        <button class="menu-tab" data-tab="pastas">Pasta & Lasagna</button>
+        <button class="menu-tab" data-tab="indian">Indian</button>
+        <button class="menu-tab" data-tab="momos">Momos & Wraps</button>
+        <button class="menu-tab" data-tab="desserts">Desserts & Drinks</button>
+      </div>
+
+      <!-- Starters -->
+      <div class="menu-panel active" id="starters">
+        <div class="menu-grid">
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1639024471283-03518883512d?w=400&q=80" class="menu-item-img" alt="Loaded Fries" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Loaded Cheese Fries</h4><div class="dots"></div><div class="price">₹240</div></div>
+              <p>Hand-cut fries smothered in cheddar, jalapeños, olives and our smoky house sauce.</p>
+              <span class="tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=400&q=80" class="menu-item-img" alt="Paneer 65" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Crispy Paneer 65</h4><div class="dots"></div><div class="price">₹260</div></div>
+              <p>South Indian classic — cottage cheese tossed in curry leaves, chilli and yoghurt batter.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=400&q=80" class="menu-item-img" alt="Bruschetta" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Tomato Basil Bruschetta</h4><div class="dots"></div><div class="price">₹220</div></div>
+              <p>Toasted sourdough, ripe tomato, garlic, basil oil and shaved parmesan.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1625938144755-652e08e359b7?w=400&q=80" class="menu-item-img" alt="Mushroom" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Garlic Butter Mushrooms</h4><div class="dots"></div><div class="price">₹290</div></div>
+              <p>Button mushrooms sautéed in herbed garlic butter, finished with cracked pepper.</p>
+              <span class="tag">Chef's Pick</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizzas -->
+      <div class="menu-panel" id="pizzas">
+        <div class="menu-grid">
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80" class="menu-item-img" alt="Margherita" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Classic Margherita</h4><div class="dots"></div><div class="price">₹320</div></div>
+              <p>San Marzano tomato, fior di latte, fresh basil, extra virgin olive oil.</p>
+              <span class="tag">Signature</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=400&q=80" class="menu-item-img" alt="Funghi" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Wild Mushroom & Truffle</h4><div class="dots"></div><div class="price">₹460</div></div>
+              <p>Sautéed mushrooms, mozzarella, truffle oil drizzle, rocket leaves.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" class="menu-item-img" alt="Veggie" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Garden Harvest</h4><div class="dots"></div><div class="price">₹380</div></div>
+              <p>Bell peppers, olives, corn, jalapeños, red onion, cherry tomato.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=400&q=80" class="menu-item-img" alt="Paneer" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Tandoori Paneer Tikka</h4><div class="dots"></div><div class="price">₹420</div></div>
+              <p>Spiced paneer, onions, peppers, mint chutney swirl on a smoky base.</p>
+              <span class="tag">Madurai Favourite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pastas -->
+      <div class="menu-panel" id="pastas">
+        <div class="menu-grid">
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400&q=80" class="menu-item-img" alt="Lasagna" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Garden Lasagna</h4><div class="dots"></div><div class="price">₹360</div></div>
+              <p>Layers of pasta, slow-cooked tomato ragù, spinach, ricotta, parmesan crust.</p>
+              <span class="tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=400&q=80" class="menu-item-img" alt="Alfredo" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Creamy Alfredo Penne</h4><div class="dots"></div><div class="price">₹320</div></div>
+              <p>Penne in silky parmesan cream sauce with mushrooms and herbs.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?w=400&q=80" class="menu-item-img" alt="Arrabbiata" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Spaghetti Arrabbiata</h4><div class="dots"></div><div class="price">₹300</div></div>
+              <p>Al dente spaghetti tossed in a spicy tomato, garlic and chilli sauce.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?w=400&q=80" class="menu-item-img" alt="Pesto" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Fresh Basil Pesto</h4><div class="dots"></div><div class="price">₹340</div></div>
+              <p>Hand-blended basil pesto, pine nuts, parmesan, fettuccine, cherry tomato.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indian -->
+      <div class="menu-panel" id="indian">
+        <div class="menu-grid">
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400&q=80" class="menu-item-img" alt="Protein Rice" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Protein Rice Bowl</h4><div class="dots"></div><div class="price">₹280</div></div>
+              <p>Brown rice, paneer, sprouted moong, roasted veg, curd, our house spice mix.</p>
+              <span class="tag">New</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=80" class="menu-item-img" alt="Paneer Butter" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Paneer Makhani</h4><div class="dots"></div><div class="price">₹340</div></div>
+              <p>Cottage cheese in a velvety tomato-cashew gravy. Served with butter naan.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400&q=80" class="menu-item-img" alt="Biriyani" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Veg Dum Biriyani</h4><div class="dots"></div><div class="price">₹300</div></div>
+              <p>Aromatic basmati layered with vegetables, saffron and slow-cooked dum-style.</p>
+              <span class="tag">Local Favourite</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1626777553635-c0d3a8e8b8f2?w=400&q=80" class="menu-item-img" alt="Dal" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Dal Makhani</h4><div class="dots"></div><div class="price">₹260</div></div>
+              <p>Black lentils slow-simmered overnight with cream, butter and tomato.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Momos & Wraps -->
+      <div class="menu-panel" id="momos">
+        <div class="menu-grid">
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400&q=80" class="menu-item-img" alt="Steamed Momos" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Steamed Veg Momos</h4><div class="dots"></div><div class="price">₹180</div></div>
+              <p>Hand-pleated dumplings with cabbage, carrot, ginger and spring onion.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1626776876749-66f3a45ef9d8?w=400&q=80" class="menu-item-img" alt="Tandoori Momos" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Tandoori Cheese Momos</h4><div class="dots"></div><div class="price">₹240</div></div>
+              <p>Cheese-stuffed momos finished in our tandoor with smoky red marinade.</p>
+              <span class="tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&q=80" class="menu-item-img" alt="Wrap" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Paneer Tikka Wrap</h4><div class="dots"></div><div class="price">₹220</div></div>
+              <p>Whole-wheat wrap stuffed with grilled paneer, mint chutney and crunch slaw.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80" class="menu-item-img" alt="Falafel" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Falafel Mediterranean Wrap</h4><div class="dots"></div><div class="price">₹260</div></div>
+              <p>Crisp chickpea falafel, hummus, pickled veg, tahini, in soft pita.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-panel" id="desserts">
+        <div class="menu-grid">
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400&q=80" class="menu-item-img" alt="Brownie" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Warm Chocolate Brownie</h4><div class="dots"></div><div class="price">₹180</div></div>
+              <p>Freshly baked dark chocolate brownie with vanilla ice cream and chocolate dust.</p>
+              <span class="tag">Bestseller</span>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=400&q=80" class="menu-item-img" alt="Tiramisu" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Classic Tiramisu</h4><div class="dots"></div><div class="price">₹220</div></div>
+              <p>Layers of coffee-soaked sponge and mascarpone cream, dusted with cocoa.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1542010589005-d1eacc3918f2?w=400&q=80" class="menu-item-img" alt="Mocktail" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Munchies House Mojito</h4><div class="dots"></div><div class="price">₹160</div></div>
+              <p>Fresh lime, mint, basil and a kiss of ginger over crushed ice.</p>
+            </div>
+          </div>
+          <div class="menu-item reveal">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&q=80" class="menu-item-img" alt="Cold Coffee" />
+            <div class="menu-item-info">
+              <div class="menu-item-head"><h4>Belgian Cold Coffee</h4><div class="dots"></div><div class="price">₹180</div></div>
+              <p>Cold-brewed espresso, milk, dark chocolate, vanilla ice cream.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#d4a843" stroke-width="2"><path d="M12 2L8 8H4l4 5-2 8 6-4 6 4-2-8 4-5h-4z"/></svg>
+            The<em>Munchies</em>
+          </a>
+          <p>A pure-vegetarian restaurant in Madurai serving comfort, craft and unforgettable evenings since 2019.</p>
+        </div>
+        <div>
+          <h4>Visit Us</h4>
+          <p>3rd, 13A, Sathyasai Nagar,<br/>Thiyagi Sankaralingam St,<br/>Madurai, Tamil Nadu 625003</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <ul><li>Mon–Sun</li><li>11:00 AM – 10:00 PM</li></ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:09363867454">093638 67454</a></li>
+            <li><a href="reservation.html">Reserve a Table</a></li>
+            <li><a href="enquiry.html">Enquiry</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 The Munchies. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

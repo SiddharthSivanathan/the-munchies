@@ -1,0 +1,17 @@
+{
+  "name": "the-munchies",
+  "version": "1.0.0",
+  "description": "Premium vegetarian restaurant website — The Munchies, Madurai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "npx --yes serve . -p 5173"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
